@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:211832,50:654C91,100:BCA7E8&height=220&section=header&text=Ritika%20Sharma&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=Building%20at%20the%20intersection%20of%20AI%20and%20Technology&descAlignY=58&descSize=15" width="100%" />
 
 <a href="https://readme-typing-svg.demolab.com">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=C4B5FD&center=true&vCenter=true&width=650&lines=ECE-AI+Undergraduate;Exploring+AI+and+Machine+Learning;Building+with+Python+and+Java;Researching+Sustainable+AI;Turning+ideas+into+real-world+projects" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=C4B5FD&center=true&vCenter=true&width=650&lines=ECE-AI+Undergrad;Learning+everything+at+this+point+%E2%9C%A8;Exploring+AI+and+Machine+Learning;Building+with+Python;Learning+everything+at+this+point" alt="Typing SVG" />
 </a>
 
 <br/>
